@@ -31,7 +31,7 @@ This platform revolutionizes research paper analysis by leveraging AI to extract
 
 ## Login menu
 
-![Login Screenshot](https://i.ibb.co.com/4ZTksLvk/Screenshot-2025-12-17-122658.png)
+![Login Screenshot](https://i.ibb.co.com/99TPw0KP/Screenshot-2025-12-17-122658.png)
 
 ### Dashboard - Upload & Analyze Papers
 ![Dashboard Screenshot](https://i.ibb.co.com/jZzvFGnj/Screenshot-2025-12-17-122857.png)
@@ -401,12 +401,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 👨‍💻 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- Email: your.email@example.com
 
 ---
 
@@ -423,15 +417,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## ⭐ Star This Repository
 
 If you find this project helpful, please give it a star! It helps others discover this tool.
-
----
-
-## 📞 Support
-
-For issues, questions, or suggestions:
-- 🐛 [Open an issue](https://github.com/yourusername/research-platform/issues)
-- 💬 [Discussions](https://github.com/yourusername/research-platform/discussions)
-- 📧 Email: your.email@example.com
 
 ---
 
