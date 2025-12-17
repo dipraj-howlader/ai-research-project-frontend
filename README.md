@@ -1,8 +1,9 @@
 # 📚 AI-Powered Research Paper Analysis Platform
 
+## Backend Code : https://github.com/dipraj-howlader/ai-research-project-backend
+
 > A full-stack web application that uses RAG (Retrieval-Augmented Generation) and AI to automatically analyze research papers, identify research gaps, and suggest future work directions.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![React](https://img.shields.io/badge/React-18.2.0-61DAFB?logo=react)
 ![Flask](https://img.shields.io/badge/Flask-3.0.0-000000?logo=flask)
 ![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python)
